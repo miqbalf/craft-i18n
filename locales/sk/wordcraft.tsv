@@ -2081,7 +2081,6 @@ template	Letter	List
 	Restart Each Page	Začať odznova na každej strane
 	Restart Each Section	Začať odznova v každom oddiele
 	Restart list after:	Začať zoznam odznova po:
-	Restore	Obnoviť
 	Restore opens an unsaved copy. Your original file stays unchanged.	Obnovením sa otvorí neuložená kópia. Pôvodný súbor zostane nezmenený.
 	Restrict Editing	Obmedziť úpravy
 	Restrict\nEditing	Obmedziť\núpravy

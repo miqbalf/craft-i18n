@@ -13,3 +13,5 @@
 
 @id	language.name	ไทย
 @plural	{n} byte|{n} bytes	{n} ไบต์
+	Live change	การเปลี่ยนแปลงสด
+	Restore	กู้คืน

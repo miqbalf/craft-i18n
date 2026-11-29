@@ -3785,7 +3785,6 @@ diagnostics	render	რენდერი
 	Resolution:	გარჩევადობა:
 @msg	resolutions must be between 1 and 2400 ppi	გარჩევადობა უნდა იყოს 1-დან 2400 ppi-მდე
 	Responsive	ადაპტური
-	Restore	აღდგენა
 	Restore every preference to its default (applied on OK)	ყველა პარამეტრის ნაგულისხმევ მნიშვნელობაზე დაბრუნება (გამოიყენება OK-ზე დაჭერისას)
 	Restore Recovered Documents	აღდგენილი დოკუმენტების აღდგენა
 	Restored documents open unsaved: save them to keep them.	აღდგენილი დოკუმენტები შეუნახავად იხსნება: შესანარჩუნებლად შეინახეთ ისინი.
