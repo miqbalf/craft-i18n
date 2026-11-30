@@ -2546,3 +2546,7 @@ paste	tables	tabel
 paste	fields	medan
 paste	notes	catatan
 paste	some formatting	sebagian format
+	Paste Options	Opsi Tempel
+	Keep Source Formatting	Pertahankan Format Sumber
+	Choose how the pasted text is formatted	Pilih format untuk teks yang ditempel
+	Pasted as text. To keep the formatting, paste with {key}.	Ditempel sebagai teks. Untuk mempertahankan format, tempel dengan {key}.
