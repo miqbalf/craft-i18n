@@ -1,0 +1,22 @@
+# Bahasa Indonesia (id) interface catalog for DeckCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	other objects	objek lain
+	Pasted from this window. To paste from other programs with the formatting, press {key}.	Ditempel dari jendela ini. Untuk menempel dari program lain beserta formatnya, tekan {key}.
+	Pasted without {items}: they can't be added while editing live yet.	Ditempel tanpa {items}: bagian itu belum bisa ditambahkan saat menyunting langsung.
+	Tables were pasted as text: tables can't be added while editing live yet.	Tabel ditempel sebagai teks: tabel belum bisa ditambahkan saat menyunting langsung.
+	the charts	bagan
+	the pictures	gambar
+	The pictures in the paste were left out: pictures can't go inside text. Click the slide outside the text and paste again.	Gambar dalam tempelan tidak disertakan: gambar tidak bisa masuk ke dalam teks. Klik slide di luar teks lalu tempel lagi.
+	the tables	tabel
+	the video and audio	video dan audio
