@@ -2561,6 +2561,10 @@ paste	some formatting	sebagian format
 	This change needs the connection to the other editors. Try again once you are reconnected.	Perubahan ini memerlukan koneksi ke editor lain. Coba lagi setelah Anda tersambung kembali.
 	This feature is paused because someone in the file uses an older version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi editor yang lebih lama. Fitur ini berfungsi lagi setelah mereka memuat ulang.
 	This feature needs the document service, which is not running right now. Try again in a moment.	Fitur ini memerlukan layanan dokumen, yang sedang tidak berjalan. Coba lagi sebentar lagi.
+	This feature is turned off while others are editing.	Fitur ini dimatikan saat orang lain sedang menyunting.
+	You can't make this change while others are editing: your access does not include it.	Anda tidak dapat membuat perubahan ini saat orang lain sedang menyunting: akses Anda tidak mencakupnya.
+	This feature is paused while others are editing. Try again in a moment.	Fitur ini dijeda saat orang lain sedang menyunting. Coba lagi sebentar lagi.
+	That change could not be made, and the Undo history was cleared. Try the change again.	Perubahan itu tidak dapat dibuat, dan riwayat Urungkan telah dihapus. Coba lakukan perubahan itu lagi.
 	This Undo would change {what}, which someone else has changed since. It wasn't undone.	Urungkan ini akan mengubah {what}, yang sudah diubah orang lain sejak itu. Tindakan tidak diurungkan.
 	Too much was typed while waiting. The last keys were not kept.	Terlalu banyak yang diketik selama menunggu. Ketikan terakhir tidak disimpan.
 	Some of what you typed while waiting could not be applied, so it was left out.	Sebagian yang Anda ketik selama menunggu tidak dapat diterapkan, jadi tidak dimasukkan.
