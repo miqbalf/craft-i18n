@@ -2546,3 +2546,33 @@ paste	tables	tabel
 paste	fields	medan
 paste	notes	catatan
 paste	some formatting	sebagian format
+
+# Exclusive steps in live editing (lane W2, 2026-12-04): the pause bar, the holder's texts and the
+# `{what}` phrases (context `step`). Drafted by an agent; for the owner's review before release.
+	{name} is changing {what}… Your typing continues in a moment.	{name} sedang mengubah {what}… Ketikan Anda berlanjut sebentar lagi.
+	Still waiting for {name}'s change. Your typing is kept.	Masih menunggu perubahan dari {name}. Ketikan Anda tetap tersimpan.
+	Updated. You can keep typing.	Sudah diperbarui. Anda dapat terus mengetik.
+	You can keep typing.	Anda dapat terus mengetik.
+	Making this change for everyone…	Menerapkan perubahan ini untuk semua orang…
+	Making this change for everyone… This one can take a little longer.	Menerapkan perubahan ini untuk semua orang… Perubahan ini bisa memakan waktu sedikit lebih lama.
+	Waiting for {name}'s change…	Menunggu perubahan dari {name}…
+	That change could not be made, try again.	Perubahan itu tidak dapat dibuat, coba lagi.
+	That change is too large to make while others are editing.	Perubahan itu terlalu besar untuk dibuat saat orang lain sedang menyunting.
+	This change needs the connection to the other editors. Try again once you are reconnected.	Perubahan ini memerlukan koneksi ke editor lain. Coba lagi setelah Anda tersambung kembali.
+	This feature is paused because someone in the file uses an older version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi editor yang lebih lama. Fitur ini berfungsi lagi setelah mereka memuat ulang.
+	This feature needs the document service, which is not running right now. Try again in a moment.	Fitur ini memerlukan layanan dokumen, yang sedang tidak berjalan. Coba lagi sebentar lagi.
+	This Undo would change {what}, which someone else has changed since. It wasn't undone.	Urungkan ini akan mengubah {what}, yang sudah diubah orang lain sejak itu. Tindakan tidak diurungkan.
+	Too much was typed while waiting. The last keys were not kept.	Terlalu banyak yang diketik selama menunggu. Ketikan terakhir tidak disimpan.
+	Changing {what}	Mengubah {what}
+	Another editor	Editor lain
+step	the page layout	tata letak halaman
+step	headers and footers	header dan footer
+step	the styles	gaya
+step	the list formatting	format daftar
+step	a table	tabel
+step	a picture	gambar
+step	references and fields	referensi dan medan
+step	comments and changes	komentar dan perubahan
+step	the sheets	lembar kerja
+step	the slide design	desain slide
+step	the document	dokumen
