@@ -2563,6 +2563,7 @@ paste	some formatting	sebagian format
 	This feature needs the document service, which is not running right now. Try again in a moment.	Fitur ini memerlukan layanan dokumen, yang sedang tidak berjalan. Coba lagi sebentar lagi.
 	This Undo would change {what}, which someone else has changed since. It wasn't undone.	Urungkan ini akan mengubah {what}, yang sudah diubah orang lain sejak itu. Tindakan tidak diurungkan.
 	Too much was typed while waiting. The last keys were not kept.	Terlalu banyak yang diketik selama menunggu. Ketikan terakhir tidak disimpan.
+	Some of what you typed while waiting could not be applied, so it was left out.	Sebagian yang Anda ketik selama menunggu tidak dapat diterapkan, jadi tidak dimasukkan.
 	Changing {what}	Mengubah {what}
 	Another editor	Editor lain
 step	the page layout	tata letak halaman
