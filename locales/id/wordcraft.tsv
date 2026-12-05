@@ -2565,6 +2565,7 @@ paste	some formatting	sebagian format
 	You can't make this change while others are editing: your access does not include it.	Anda tidak dapat membuat perubahan ini saat orang lain sedang menyunting: akses Anda tidak mencakupnya.
 	This feature is paused while others are editing. Try again in a moment.	Fitur ini dijeda saat orang lain sedang menyunting. Coba lagi sebentar lagi.
 	That change could not be made, and the Undo history was cleared. Try the change again.	Perubahan itu tidak dapat dibuat, dan riwayat Urungkan telah dihapus. Coba lakukan perubahan itu lagi.
+	This file is read-only for you.	Berkas ini hanya baca untuk Anda.
 	This Undo would change {what}, which someone else has changed since. It wasn't undone.	Urungkan ini akan mengubah {what}, yang sudah diubah orang lain sejak itu. Tindakan tidak diurungkan.
 	Too much was typed while waiting. The last keys were not kept.	Terlalu banyak yang diketik selama menunggu. Ketikan terakhir tidak disimpan.
 	Some of what you typed while waiting could not be applied, so it was left out.	Sebagian yang Anda ketik selama menunggu tidak dapat diterapkan, jadi tidak dimasukkan.
