@@ -2559,7 +2559,7 @@ paste	some formatting	sebagian format
 	That change could not be made, try again.	Perubahan itu tidak dapat dibuat, coba lagi.
 	That change is too large to make while others are editing.	Perubahan itu terlalu besar untuk dibuat saat orang lain sedang menyunting.
 	This change needs the connection to the other editors. Try again once you are reconnected.	Perubahan ini memerlukan koneksi ke editor lain. Coba lagi setelah Anda tersambung kembali.
-	This feature is paused because someone in the file uses an older version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi editor yang lebih lama. Fitur ini berfungsi lagi setelah mereka memuat ulang.
+	This feature is paused because someone in the file uses an older or different version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi editor yang lebih lama atau berbeda. Fitur ini berfungsi lagi setelah mereka memuat ulang.
 	This feature needs the document service, which is not running right now. Try again in a moment.	Fitur ini memerlukan layanan dokumen, yang sedang tidak berjalan. Coba lagi sebentar lagi.
 	This feature is turned off while others are editing.	Fitur ini dimatikan saat orang lain sedang menyunting.
 	You can't make this change while others are editing: your access does not include it.	Anda tidak dapat membuat perubahan ini saat orang lain sedang menyunting: akses Anda tidak mencakupnya.
