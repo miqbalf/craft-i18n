@@ -2571,6 +2571,12 @@ paste	some formatting	sebagian format
 	Some of what you typed while waiting could not be applied, so it was left out.	Sebagian yang Anda ketik selama menunggu tidak dapat diterapkan, jadi tidak dimasukkan.
 	Changing {what}	Mengubah {what}
 	Another editor	Editor lain
+
+# Exclusive steps, integration lane W4 (2026-12-05): a step whose table or picture was changed by
+# someone else meanwhile (W4c), and Reset Picture without the original (W4c). Drafted by an agent;
+# for the owner review before release.
+	The table or picture you pointed at was changed by someone else, so nothing was done.	Tabel atau gambar yang Anda tunjuk sudah diubah oleh orang lain, jadi tidak ada yang dilakukan.
+	The original of this picture is not available here, so it can't be reset.	Versi asli gambar ini tidak tersedia di sini, jadi gambar tidak dapat diatur ulang.
 step	the page layout	tata letak halaman
 step	headers and footers	header dan footer
 step	the styles	gaya
