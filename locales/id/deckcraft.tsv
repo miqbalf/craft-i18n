@@ -1,0 +1,29 @@
+# Bahasa Indonesia (id) interface catalog for DeckCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns.
+# Live editing and exclusive steps (lane D1).
+	That change could not be made, try again.	Perubahan itu tidak dapat dibuat, coba lagi.
+	That change is too large to make while others are editing.	Perubahan itu terlalu besar untuk dibuat saat orang lain sedang menyunting.
+	This change needs the connection to the other editors. Try again once you are reconnected.	Perubahan ini memerlukan koneksi ke editor lain. Coba lagi setelah Anda tersambung kembali.
+	This feature is paused because someone in the file uses an older or different version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi editor yang lebih lama atau berbeda. Fitur ini berfungsi lagi setelah mereka memuat ulang.
+	Waiting for {name}'s change…	Menunggu perubahan dari {name}…
+	Making this change for everyone…	Menerapkan perubahan ini untuk semua orang…
+	{name} is changing {what}… Your typing continues in a moment.	{name} sedang mengubah {what}… Ketikan Anda berlanjut sebentar lagi.
+	Still waiting for {name}'s change. Your typing is kept.	Masih menunggu perubahan dari {name}. Ketikan Anda tetap tersimpan.
+	Updated. You can keep typing.	Sudah diperbarui. Anda dapat terus mengetik.
+	You can keep typing.	Anda dapat terus mengetik.
+	the slide design	desain slide
+	a table	sebuah tabel
+	a picture	sebuah gambar
+	comments and changes	komentar dan perubahan
+	the presentation	presentasi
+	Not available while editing live yet	Belum tersedia saat menyunting langsung
+	Pictures, video and audio can't be added while editing live yet	Gambar, video, dan audio belum dapat ditambahkan saat menyunting langsung
+	This file is read-only for you.	Berkas ini hanya baca untuk Anda.
+	Editing is paused until the link to the other editors is back	Penyuntingan dijeda sampai koneksi ke editor lain kembali
+	Editing live	Menyunting langsung
+	Viewing	Melihat
+	Someone else changed this since; not undone	Orang lain telah mengubah ini; tidak dibatalkan
+	Your command will run once {name}'s change is done.	Perintah Anda dijalankan setelah perubahan dari {name} selesai.
