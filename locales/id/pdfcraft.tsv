@@ -3439,3 +3439,32 @@ calendar weekday	We	Rab
 	This document's script is asking	Skrip dokumen ini bertanya
 	Document: {name}	Dokumen: {name}
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Permintaan ini berasal dari dokumen, bukan dari PdfCraft. Masukkan kata sandi hanya jika Anda memercayai dokumen ini.
+
+# Live editing: whole-document steps (lane P1)
+	That change could not be made, try again.	Perubahan itu tidak dapat dibuat, coba lagi.
+	That change is too large to make while others are editing.	Perubahan itu terlalu besar untuk dibuat selagi orang lain sedang menyunting.
+	This change needs the connection to the other editors. Try again once you are reconnected.	Perubahan ini memerlukan koneksi ke penyunting lain. Coba lagi setelah Anda tersambung kembali.
+	This feature is paused because someone in the file uses an older or different version of the editor. It works again when they reload.	Fitur ini dijeda karena seseorang di berkas ini memakai versi penyunting yang lebih lama atau berbeda. Fitur ini berfungsi lagi setelah mereka memuat ulang.
+	This feature needs the document service, which is not running right now. Try again in a moment.	Fitur ini memerlukan layanan dokumen, yang sedang tidak berjalan. Coba lagi sebentar lagi.
+	Your previous change is still being made. Try again in a moment.	Perubahan Anda sebelumnya masih sedang dibuat. Coba lagi sebentar lagi.
+	This Undo would change the document, which someone else has changed since. It wasn't undone.	Urungkan ini akan mengubah dokumen, yang sejak itu telah diubah orang lain. Tindakan tidak diurungkan.
+	Someone is still editing a page, so that change was not made. Try again when they finish.	Seseorang masih menyunting sebuah halaman, jadi perubahan itu tidak dibuat. Coba lagi setelah mereka selesai.
+	Another editor's change to the whole document could not be loaded here, so live editing ended in this window. Open the file again to go on.	Perubahan penyunting lain pada seluruh dokumen tidak dapat dimuat di sini, jadi penyuntingan langsung di jendela ini berakhir. Buka berkas lagi untuk melanjutkan.
+	The PDF's password protection was changed, so live editing ended. Open the file again to go on.	Perlindungan kata sandi PDF ini diubah, jadi penyuntingan langsung berakhir. Buka berkas lagi untuk melanjutkan.
+	{name} is changing {what}… Your changes continue in a moment.	{name} sedang mengubah {what}… Perubahan Anda berlanjut sebentar lagi.
+	Still waiting for {name}'s change.	Masih menunggu perubahan dari {name}.
+	Making this change for everyone… This one can take a little longer.	Membuat perubahan ini untuk semua orang… Yang ini bisa memakan waktu sedikit lebih lama.
+	Waiting for {name}'s change…	Menunggu perubahan dari {name}…
+	Loading {name}'s change…	Memuat perubahan dari {name}…
+	Loading another editor's change…	Memuat perubahan dari penyunting lain…
+	Another editor	Penyunting lain
+	the pages	halaman-halaman
+	the form	formulir
+	the attachments	lampiran
+	the accessibility tags	tag aksesibilitas
+	the scripts	skrip
+	the redactions	redaksi
+	the document's security	keamanan dokumen
+	the document	dokumen
+	This change can't be made while others edit in this window.	Perubahan ini tidak dapat dibuat selagi orang lain menyunting di jendela ini.
+	This file is read-only for you.	Berkas ini hanya-baca untuk Anda.
