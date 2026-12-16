@@ -2615,5 +2615,8 @@ step	the document	dokumen
 	the file wasn't found	berkas tidak ditemukan
 	too many mentions at once, try again in a few minutes	terlalu banyak sebutan sekaligus, coba lagi dalam beberapa menit
 	the server isn't reachable	server tidak dapat dijangkau
-	this server needs a password on shares, so share it from the Share panel	server ini mewajibkan kata sandi untuk berbagi, jadi bagikan dari panel Bagikan
 	your session ended, reload the page to sign in again	sesi Anda berakhir, muat ulang halaman untuk masuk lagi
+	{name} was told in Nextcloud, but the email didn't go out.	{name} sudah diberi tahu di Nextcloud, tetapi emailnya tidak terkirim.
+	The email to {name} didn't go out. Mention them again to retry.	Email ke {name} tidak terkirim. Sebut lagi untuk mencoba ulang.
+	{name} has been told about this file many times today, so not again for now.	{name} sudah berkali-kali diberi tahu tentang berkas ini hari ini, jadi tidak lagi untuk sekarang.
+	Couldn't share the file with {name}: shares on this server need a password, so share it from the Share panel.	Tidak dapat membagikan berkas dengan {name}: berbagi di server ini memerlukan kata sandi, jadi bagikan dari panel Bagikan.
