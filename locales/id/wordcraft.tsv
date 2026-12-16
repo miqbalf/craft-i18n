@@ -2605,3 +2605,13 @@ step	the document	dokumen
 	sharing by email is off on this server	berbagi lewat email dinonaktifkan di server ini
 	the server refused	server menolak
 	People to mention	Orang yang akan disebut
+	sharing didn't work	berbagi gagal
+	You don't need to mention yourself.	Anda tidak perlu menyebut diri sendiri.
+	{name} was already told about this comment.	{name} sudah diberi tahu tentang komentar ini.
+	Couldn't find {name}.	Tidak dapat menemukan {name}.
+	mentions are turned off on this server	sebutan dinonaktifkan di server ini
+	the server didn't accept it	server tidak menerimanya
+	you can't do that with this file	Anda tidak dapat melakukannya pada berkas ini
+	the file wasn't found	berkas tidak ditemukan
+	too many mentions at once, try again in a few minutes	terlalu banyak sebutan sekaligus, coba lagi dalam beberapa menit
+	the server isn't reachable	server tidak dapat dijangkau
