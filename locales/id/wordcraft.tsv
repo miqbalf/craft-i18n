@@ -2588,3 +2588,20 @@ step	comments and changes	komentar dan perubahan
 step	the sheets	lembar kerja
 step	the slide design	desain slide
 step	the document	dokumen
+	can't open this file yet	belum bisa membuka berkas ini
+	Nextcloud user	Pengguna Nextcloud
+	Email address	Alamat email
+	No one found	Tidak ada yang ditemukan
+	Couldn't search for people	Tidak dapat mencari orang
+	{name} can't open this file	{name} tidak dapat membuka berkas ini
+	Share and mention	Bagikan dan sebut
+	{names} will be told about your comment.	{names} akan diberi tahu tentang komentar Anda.
+	Shared the file with {names}.	Berkas telah dibagikan dengan {names}.
+	Couldn't tell {name} about your comment.	Tidak dapat memberi tahu {name} tentang komentar Anda.
+	Couldn't share the file with {name}: {reason}.	Tidak dapat membagikan berkas dengan {name}: {reason}.
+	Couldn't send the mention: {error}.	Tidak dapat mengirim sebutan: {error}.
+	{names} won't be told about your comment.	{names} tidak akan diberi tahu tentang komentar Anda.
+	you can't share this file	Anda tidak dapat membagikan berkas ini
+	sharing by email is off on this server	berbagi lewat email dinonaktifkan di server ini
+	the server refused	server menolak
+	People to mention	Orang yang akan disebut
