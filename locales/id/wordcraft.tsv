@@ -2615,3 +2615,5 @@ step	the document	dokumen
 	the file wasn't found	berkas tidak ditemukan
 	too many mentions at once, try again in a few minutes	terlalu banyak sebutan sekaligus, coba lagi dalam beberapa menit
 	the server isn't reachable	server tidak dapat dijangkau
+	this server needs a password on shares, so share it from the Share panel	server ini mewajibkan kata sandi untuk berbagi, jadi bagikan dari panel Bagikan
+	your session ended, reload the page to sign in again	sesi Anda berakhir, muat ulang halaman untuk masuk lagi
