@@ -2588,3 +2588,35 @@ step	comments and changes	komentar dan perubahan
 step	the sheets	lembar kerja
 step	the slide design	desain slide
 step	the document	dokumen
+	can't open this file yet	belum bisa membuka berkas ini
+	Nextcloud user	Pengguna Nextcloud
+	Email address	Alamat email
+	No one found	Tidak ada yang ditemukan
+	Couldn't search for people	Tidak dapat mencari orang
+	{name} can't open this file	{name} tidak dapat membuka berkas ini
+	Share and mention	Bagikan dan sebut
+	{names} will be told about your comment.	{names} akan diberi tahu tentang komentar Anda.
+	Shared the file with {names}.	Berkas telah dibagikan dengan {names}.
+	Couldn't tell {name} about your comment.	Tidak dapat memberi tahu {name} tentang komentar Anda.
+	Couldn't share the file with {name}: {reason}.	Tidak dapat membagikan berkas dengan {name}: {reason}.
+	Couldn't send the mention: {error}.	Tidak dapat mengirim sebutan: {error}.
+	{names} won't be told about your comment.	{names} tidak akan diberi tahu tentang komentar Anda.
+	you can't share this file	Anda tidak dapat membagikan berkas ini
+	sharing by email is off on this server	berbagi lewat email dinonaktifkan di server ini
+	the server refused	server menolak
+	People to mention	Orang yang akan disebut
+	sharing didn't work	berbagi gagal
+	You don't need to mention yourself.	Anda tidak perlu menyebut diri sendiri.
+	{name} was already told about this comment.	{name} sudah diberi tahu tentang komentar ini.
+	Couldn't find {name}.	Tidak dapat menemukan {name}.
+	mentions are turned off on this server	sebutan dinonaktifkan di server ini
+	the server didn't accept it	server tidak menerimanya
+	you can't do that with this file	Anda tidak dapat melakukannya pada berkas ini
+	the file wasn't found	berkas tidak ditemukan
+	too many mentions at once, try again in a few minutes	terlalu banyak sebutan sekaligus, coba lagi dalam beberapa menit
+	the server isn't reachable	server tidak dapat dijangkau
+	your session ended, reload the page to sign in again	sesi Anda berakhir, muat ulang halaman untuk masuk lagi
+	{name} was told in Nextcloud, but the email didn't go out.	{name} sudah diberi tahu di Nextcloud, tetapi emailnya tidak terkirim.
+	The email to {name} didn't go out. Mention them again to retry.	Email ke {name} tidak terkirim. Sebut lagi untuk mencoba ulang.
+	{name} has been told about this file many times today, so not again for now.	{name} sudah berkali-kali diberi tahu tentang berkas ini hari ini, jadi tidak lagi untuk sekarang.
+	Couldn't share the file with {name}: shares on this server need a password, so share it from the Share panel.	Tidak dapat membagikan berkas dengan {name}: berbagi di server ini memerlukan kata sandi, jadi bagikan dari panel Bagikan.

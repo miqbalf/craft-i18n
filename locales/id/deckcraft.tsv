@@ -1,0 +1,39 @@
+# Bahasa Indonesia (id) interface catalog for DeckCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+# Comment @mentions (MN1). "Cancel" is in common.tsv.
+	The mention could not be sent: {error}	Sebutan tidak dapat dikirim: {error}
+	{name} can't open this file	{name} tidak dapat membuka berkas ini
+	Share and mention	Bagikan dan sebut
+	Shared with {name} and told them about your comment.	Dibagikan kepada {name} dan mereka sudah diberi tahu tentang komentar Anda.
+	Couldn't share with {name}: {error}	Tidak dapat berbagi dengan {name}: {error}
+	can't open this file yet	belum dapat membuka berkas ini
+	People to mention	Orang yang dapat disebut
+	{name} was not told: {error}	{name} tidak diberi tahu: {error}
+	mentions are turned off on this server	sebutan dimatikan di server ini
+	the server did not accept the request	server tidak menerima permintaan ini
+	you are not allowed to do that	Anda tidak diizinkan melakukannya
+	the file was not found	berkas tidak ditemukan
+	the server is busy, try again in a moment	server sedang sibuk, coba lagi sebentar lagi
+	the server could not be reached	server tidak dapat dihubungi
+	you are not allowed to share this file	Anda tidak diizinkan membagikan berkas ini
+	sharing by email is turned off on this server	berbagi lewat email dimatikan di server ini
+	the file could not be shared	berkas tidak dapat dibagikan
+	the notification could not be delivered	notifikasi tidak dapat dikirim
+	the email could not be sent	email tidak dapat dikirim
+	this server needs a password on email shares, so share it from the Share panel	server ini mewajibkan kata sandi untuk berbagi lewat email, jadi bagikan dari panel Bagikan
+	they were already told about this file many times today, try again tomorrow	mereka sudah berkali-kali diberi tahu tentang berkas ini hari ini, coba lagi besok
+	your session ended, reload the page to sign in again	sesi Anda berakhir, muat ulang halaman untuk masuk lagi
+	{name} was told in Nextcloud, but the email could not be sent.	{name} sudah diberi tahu di Nextcloud, tetapi email tidak dapat dikirim.
+	Shared with {name} and told them in Nextcloud, but the email could not be sent.	Dibagikan kepada {name} dan mereka sudah diberi tahu di Nextcloud, tetapi email tidak dapat dikirim.
+	Shared with {name}, but they were not told: {error}	Dibagikan kepada {name}, tetapi mereka tidak diberi tahu: {error}
