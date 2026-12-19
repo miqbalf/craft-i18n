@@ -2620,3 +2620,6 @@ step	the document	dokumen
 	The email to {name} didn't go out. Mention them again to retry.	Email ke {name} tidak terkirim. Sebut lagi untuk mencoba ulang.
 	{name} has been told about this file many times today, so not again for now.	{name} sudah berkali-kali diberi tahu tentang berkas ini hari ini, jadi tidak lagi untuk sekarang.
 	Couldn't share the file with {name}: shares on this server need a password, so share it from the Share panel.	Tidak dapat membagikan berkas dengan {name}: berbagi di server ini memerlukan kata sandi, jadi bagikan dari panel Bagikan.
+
+# Desktop comment @mentions: the signed_out code.
+	you're signed out, sign in through udinCraft Launcher	Anda sudah keluar, masuk lagi melalui udinCraft Launcher
