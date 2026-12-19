@@ -1187,3 +1187,6 @@ theme	Appearance	Tampilan
 	{n} min ago	{n} mnt lalu
 @plural	{n} step|{n} steps	{n} langkah
 	● Recording	● Merekam
+
+# Share (all apps, craft-share NO_NEXTCLOUD).
+	No Nextcloud connected	Tidak ada Nextcloud yang tersambung
